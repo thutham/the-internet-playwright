@@ -14,7 +14,7 @@ test.describe("Login", () => {
       );
     },
   );
-  const invalidCreateria = [
+  const invalidCredentials = [
     {
       username: "abc",
       password: USERS.password,
@@ -26,7 +26,7 @@ test.describe("Login", () => {
       errorMessage: "Your password is invalid!",
     },
   ];
-  for (const i of invalidCreateria) {
+  for (const i of invalidCredentials) {
     test(`should return error when ${i.errorMessage}`, async ({
       loginPage,
     }) => {

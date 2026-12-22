@@ -1,10 +1,5 @@
 import type { Locator, Page } from "@playwright/test";
 
-/**
- * Base class for all page objects.
- * Holds what every page shares: the open() method
- * and the header (shopping cart, menu).
- */
 export class BasePage {
   constructor(
     protected readonly page: Page,
