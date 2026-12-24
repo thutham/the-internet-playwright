@@ -48,6 +48,7 @@ tests/          Test specs
 | Area | Page | Tests |
 | --- | --- | --- |
 | Form authentication | `/login`, `/secure` | Valid login, invalid username, invalid password, logout |
+| Alert page |`/javascript_alerts`| Accept, cancel, prompt
 
 ## CI
 

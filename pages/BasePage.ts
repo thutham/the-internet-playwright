@@ -13,5 +13,4 @@ export class BasePage {
   get flashMessage(): Locator {
     return this.page.locator("#flash");
   }
-  
 }

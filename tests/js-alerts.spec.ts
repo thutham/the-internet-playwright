@@ -1,5 +1,4 @@
 import { test, expect } from "../fixtures/pages";
-import { JsAlertsPage } from "../pages/JsAlertsPage";
 
 test.describe("Alert", () => {
   test.beforeEach(async ({ jsAlertsPage }) => {
@@ -13,13 +12,13 @@ test.describe("Alert", () => {
       "You successfully clicked an alert",
     );
   });
-  test("should confirm alert successfully", async ({ jsAlertsPage }) => {
+  test("should accept a JS confirm", async ({ jsAlertsPage }) => {
     //  Check the popup and the result on the page
     const message = await jsAlertsPage.acceptConfirm();
     expect(message).toBe("I am a JS Confirm");
     await expect(jsAlertsPage.result).toHaveText("You clicked: Ok");
   });
-  test("should cancel alert successfully", async ({ jsAlertsPage }) => {
+  test("should cancel a JS confirm", async ({ jsAlertsPage }) => {
     //  Check the popup and the result on the page
     const message = await jsAlertsPage.dismissConfirm();
     expect(message).toBe("I am a JS Confirm");
