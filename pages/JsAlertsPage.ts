@@ -1,4 +1,4 @@
-import { Page, Locator } from "@playwright/test";
+import type { Locator, Page } from "@playwright/test";
 import { BasePage } from "./BasePage";
 
 export class JsAlertsPage extends BasePage {
@@ -17,9 +17,7 @@ export class JsAlertsPage extends BasePage {
   get result(): Locator {
     return this.page.locator("#result");
   }
-  async openAlert() {
-    await this.alertBtn.click();
-  }
+
   // Shared steps: register the handler, click, return the popup text
   private async clickAndHandleDialog(
     button: Locator,
@@ -42,14 +40,14 @@ export class JsAlertsPage extends BasePage {
   async acceptAlert(): Promise<string> {
     return this.clickAndHandleDialog(this.alertBtn, true);
   }
-  async confirmAlert(): Promise<string> {
+  async acceptConfirm(): Promise<string> {
     return this.clickAndHandleDialog(this.confirmBtn, true);
   }
-  async cancelAlert(): Promise<string> {
+  async dismissConfirm(): Promise<string> {
     return this.clickAndHandleDialog(this.confirmBtn, false);
   }
   async answerPrompt(enterValue: string): Promise<string> {
-    return this.clickAndHandleDialog(this.promptBtn, true, `${enterValue}`);
+    return this.clickAndHandleDialog(this.promptBtn, true, enterValue);
   }
   async cancelPrompt(): Promise<string> {
     return this.clickAndHandleDialog(this.promptBtn, false);
