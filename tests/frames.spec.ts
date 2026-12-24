@@ -1,6 +1,6 @@
 import { test, expect } from "../fixtures/pages";
 
-test.describe("frames",()=>{
+test.describe("Nested frames",()=>{
     const frames = [
   { name: "left", text: "LEFT" },
   { name: "middle", text: "MIDDLE" },
