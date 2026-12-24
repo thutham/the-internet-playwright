@@ -2,7 +2,7 @@ import { test, expect } from "../fixtures/pages";
 import { USERS } from "../test-data/users";
 test.describe("Login", () => {
   test(
-    "should log in successfully with standard_user",
+    "should log in successfully",
     { tag: "@smoke" },
     async ({ loginPage, securePage, page }) => {
       await loginPage.open();
