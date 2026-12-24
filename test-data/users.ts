@@ -1,4 +1,4 @@
 export const USERS = {
   userName: "tomsmith",
-  password:"SuperSecretPassword!"
+  password: "SuperSecretPassword!",
 } as const;

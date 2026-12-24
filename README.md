@@ -24,14 +24,14 @@ npx playwright install chromium
 
 ## Running tests
 
-| Command | What it does |
-| --- | --- |
-| `npm test` | Run all tests (headless) |
-| `npm run test:headed` | Run with the browser visible |
-| `npm run test:ui` | Open Playwright UI mode |
-| `npm run report` | Open the last HTML report |
-| `npm run typecheck` | Check TypeScript types |
-| `npx playwright test --grep @smoke` | Run smoke tests only |
+| Command                             | What it does                 |
+| ----------------------------------- | ---------------------------- |
+| `npm test`                          | Run all tests (headless)     |
+| `npm run test:headed`               | Run with the browser visible |
+| `npm run test:ui`                   | Open Playwright UI mode      |
+| `npm run report`                    | Open the last HTML report    |
+| `npm run typecheck`                 | Check TypeScript types       |
+| `npx playwright test --grep @smoke` | Run smoke tests only         |
 
 ## Project structure
 
@@ -45,12 +45,12 @@ tests/          Test specs
 
 ## Test coverage
 
-| Area | Page | Tests |
-| --- | --- | --- |
-| Form authentication | `/login`, `/secure` | Valid login, invalid username, invalid password, logout |
-| Alert page |`/javascript_alerts`| Accept, cancel, prompt|
-| NestedFrames page |`/nested_frames`| read left LEFT, middle MIDDLE, right RIGHT, bottom BOTTOM|
-| Window page |`/windows`| Open new window, keep the original|
+| Area                | Page                 | Tests                                                     |
+| ------------------- | -------------------- | --------------------------------------------------------- |
+| Form authentication | `/login`, `/secure`  | Valid login, invalid username, invalid password, logout   |
+| Alert page          | `/javascript_alerts` | Accept, cancel, prompt                                    |
+| NestedFrames page   | `/nested_frames`     | read left LEFT, middle MIDDLE, right RIGHT, bottom BOTTOM |
+| Window page         | `/windows`           | Open new window, keep the original                        |
 
 ## CI
 

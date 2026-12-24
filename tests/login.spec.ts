@@ -46,7 +46,7 @@ test.describe("Login", () => {
     await expect(securePage.flashMessage).toContainText(
       "You logged into a secure area!",
     );
-    
+
     await securePage.logout();
     await expect(page).toHaveURL(/login/);
     await expect(loginPage.flashMessage).toContainText(
