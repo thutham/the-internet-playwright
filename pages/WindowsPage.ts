@@ -8,7 +8,7 @@ export class WindowsPage extends BasePage {
   get clickHereLink(): Locator {
     return this.page.getByRole("link", { name: "Click Here" });
   }
-  get title():Locator{
+  get title(): Locator {
     return this.page.locator("h3");
   }
 
@@ -19,5 +19,4 @@ export class WindowsPage extends BasePage {
     await newPage.waitForLoadState();
     return newPage;
   }
-
 }

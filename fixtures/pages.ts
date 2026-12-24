@@ -3,8 +3,7 @@ import { LoginPage } from "../pages/LoginPage";
 import { SecurePage } from "../pages/SecurePage";
 import { JsAlertsPage } from "../pages/JsAlertsPage";
 import { NestedFramesPage } from "../pages/NestedFramesPage";
-import {WindowsPage} from "../pages/WindowsPage";
-
+import { WindowsPage } from "../pages/WindowsPage";
 
 type Pages = {
   loginPage: LoginPage;
@@ -27,7 +26,7 @@ export const test = base.extend<Pages>({
   nestedFramesPage: async ({ page }, use) => {
     await use(new NestedFramesPage(page));
   },
-   windowsPage: async ({ page }, use) => {
+  windowsPage: async ({ page }, use) => {
     await use(new WindowsPage(page));
   },
 });
