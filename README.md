@@ -48,7 +48,9 @@ tests/          Test specs
 | Area | Page | Tests |
 | --- | --- | --- |
 | Form authentication | `/login`, `/secure` | Valid login, invalid username, invalid password, logout |
-| Alert page |`/javascript_alerts`| Accept, cancel, prompt
+| Alert page |`/javascript_alerts`| Accept, cancel, prompt|
+| NestedFrames page |`/nested_frames`| read left LEFT, middle MIDDLE, right RIGHT, bottom BOTTOM|
+| Window page |`/windows`| Open new window, keep the original|
 
 ## CI
 
