@@ -7,6 +7,7 @@ import { WindowsPage } from "../pages/WindowsPage";
 import { UploadPage } from "../pages/UploadPage";
 import { DownloadPage } from "../pages/DownloadPage";
 import { DragAndDropPage } from "../pages/DragAndDropPage";
+import { TablesPage } from "../pages/TablesPage";
 
 type Pages = {
   loginPage: LoginPage;
@@ -17,6 +18,7 @@ type Pages = {
   uploadPage: UploadPage;
   downloadPage: DownloadPage;
   dragAndDropPage: DragAndDropPage;
+  tablesPage: TablesPage;
 };
 
 export const test = base.extend<Pages>({
@@ -43,6 +45,9 @@ export const test = base.extend<Pages>({
   },
   dragAndDropPage: async ({ page }, use) => {
     await use(new DragAndDropPage(page));
+  },
+  tablesPage: async ({ page }, use) => {
+    await use(new TablesPage(page));
   },
 });
 
