@@ -55,7 +55,7 @@ tests/          Test specs
 | Download page       | `/download`          | Valid down load.                                          |
 | Drag and Drop page  | `/drag_and_drop`     | Valid drag and drop                                       |
 | Download page       | `/dynamic_loading/`  | Validate after loading                                    |
-| Table page          | `/tables/`           | Validate vaue on tables                                   |
+| Table page          | `/tables`           | Validate vaue on tables                                   |
 
 ## CI
 
