@@ -6,6 +6,7 @@ import { NestedFramesPage } from "../pages/NestedFramesPage";
 import { WindowsPage } from "../pages/WindowsPage";
 import { UploadPage } from "../pages/UploadPage";
 import { DownloadPage } from "../pages/DownloadPage";
+import { DragAndDropPage } from "../pages/DragAndDropPage";
 
 type Pages = {
   loginPage: LoginPage;
@@ -14,7 +15,8 @@ type Pages = {
   nestedFramesPage: NestedFramesPage;
   windowsPage: WindowsPage;
   uploadPage: UploadPage;
-  downloadPage: DownloadPage
+  downloadPage: DownloadPage;
+  dragAndDropPage: DragAndDropPage;
 };
 
 export const test = base.extend<Pages>({
@@ -38,6 +40,9 @@ export const test = base.extend<Pages>({
   },
   downloadPage: async ({ page }, use) => {
     await use(new DownloadPage(page));
+  },
+  dragAndDropPage: async ({ page }, use) => {
+    await use(new DragAndDropPage(page));
   },
 });
 
