@@ -52,7 +52,9 @@ tests/          Test specs
 | NestedFrames page   | `/nested_frames`     | read left LEFT, middle MIDDLE, right RIGHT, bottom BOTTOM |
 | Window page         | `/windows`           | Open new window, keep the original                        |
 | Upload page         | `/upload`            | Valid upload                                              |
-| Download page         | `/download`        | Valid down load.                                          |
+| Download page       | `/download`          | Valid down load.                                          |
+| Drag and Drop page  | `/drag_and_drop`     | Valid drag and dropß                                       |
+| Download page       | `/dynamic_loading/`  | Validate after loading                                    |
 
 ## CI
 
