@@ -6,7 +6,7 @@ import { NestedFramesPage } from "../pages/NestedFramesPage";
 import { WindowsPage } from "../pages/WindowsPage";
 import { UploadPage } from "../pages/UploadPage";
 import { DownloadPage } from "../pages/DownloadPage";
-import {DragAndDropPage} from "../pages/DragAndDropPage"
+import { DragAndDropPage } from "../pages/DragAndDropPage";
 
 type Pages = {
   loginPage: LoginPage;
@@ -16,7 +16,7 @@ type Pages = {
   windowsPage: WindowsPage;
   uploadPage: UploadPage;
   downloadPage: DownloadPage;
-  dragAndDropPage:DragAndDropPage
+  dragAndDropPage: DragAndDropPage;
 };
 
 export const test = base.extend<Pages>({

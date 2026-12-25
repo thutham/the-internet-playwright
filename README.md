@@ -53,7 +53,7 @@ tests/          Test specs
 | Window page         | `/windows`           | Open new window, keep the original                        |
 | Upload page         | `/upload`            | Valid upload                                              |
 | Download page       | `/download`          | Valid down load.                                          |
-| Drag and Drop page  | `/drag_and_drop`     | Valid drag and dropß                                       |
+| Drag and Drop page  | `/drag_and_drop`     | Valid drag and dropß                                      |
 | Download page       | `/dynamic_loading/`  | Validate after loading                                    |
 
 ## CI

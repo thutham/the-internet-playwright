@@ -3,7 +3,7 @@ import { BasePage } from "./BasePage";
 
 export class DynamicLoadingPage extends BasePage {
   constructor(page: Page, example: 1 | 2) {
-    super(page, `\/dynamic_loading/${example}`);
+    super(page, `/dynamic_loading/${example}`);
   }
   get startBtn(): Locator {
     return this.page.getByRole("button", { name: "Start" });
