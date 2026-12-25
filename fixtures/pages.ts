@@ -4,6 +4,8 @@ import { SecurePage } from "../pages/SecurePage";
 import { JsAlertsPage } from "../pages/JsAlertsPage";
 import { NestedFramesPage } from "../pages/NestedFramesPage";
 import { WindowsPage } from "../pages/WindowsPage";
+import { UploadPage } from "../pages/UploadPage";
+import { DownloadPage } from "../pages/DownloadPage";
 
 type Pages = {
   loginPage: LoginPage;
@@ -11,6 +13,8 @@ type Pages = {
   jsAlertsPage: JsAlertsPage;
   nestedFramesPage: NestedFramesPage;
   windowsPage: WindowsPage;
+  uploadPage: UploadPage;
+  downloadPage: DownloadPage
 };
 
 export const test = base.extend<Pages>({
@@ -28,6 +32,12 @@ export const test = base.extend<Pages>({
   },
   windowsPage: async ({ page }, use) => {
     await use(new WindowsPage(page));
+  },
+  uploadPage: async ({ page }, use) => {
+    await use(new UploadPage(page));
+  },
+  downloadPage: async ({ page }, use) => {
+    await use(new DownloadPage(page));
   },
 });
 

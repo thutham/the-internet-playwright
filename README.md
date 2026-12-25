@@ -51,6 +51,8 @@ tests/          Test specs
 | Alert page          | `/javascript_alerts` | Accept, cancel, prompt                                    |
 | NestedFrames page   | `/nested_frames`     | read left LEFT, middle MIDDLE, right RIGHT, bottom BOTTOM |
 | Window page         | `/windows`           | Open new window, keep the original                        |
+| Upload page         | `/upload`            | Valid upload                                              |
+| Download page         | `/download`        | Valid down load.                                          |
 
 ## CI
 
