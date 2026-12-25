@@ -1,5 +1,5 @@
 import { test, expect } from "../fixtures/pages";
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 test.describe("upload file", () => {
   test.beforeEach(async ({ uploadPage }) => {
@@ -10,23 +10,29 @@ test.describe("upload file", () => {
     await uploadPage.upload(fileStore);
     await expect(uploadPage.heading).toHaveText("File Uploaded!");
   });
-  test("should download successfully", async ({ uploadPage, downloadPage }) => {
-    const fileName = "sample.txt";
-    const fileStore = `test-data/files/${fileName}`;
-    await uploadPage.upload(fileStore);
+  test("should download the uploaded file", async ({
+    uploadPage,
+    downloadPage,
+  }) => {
+    // 1. Create a file with a unique name and content for THIS run
+    const fileName = `sample-${Date.now()}.txt`;
+    const content = `Uploaded by the-internet-playwright at ${new Date().toISOString()}`;
+    mkdirSync("test-results/uploads", { recursive: true });
+    const uploadPath = `test-results/uploads/${fileName}`;
+    writeFileSync(uploadPath, content);
+
+    // 2. Upload it
+    await uploadPage.upload(uploadPath);
     await expect(uploadPage.heading).toHaveText("File Uploaded!");
 
+    // 3. Download it back by its unique name
     await downloadPage.open();
     const download = await downloadPage.download(fileName);
     expect(download.suggestedFilename()).toBe(fileName);
 
+    // 4. Save it and compare the content
     const savedPath = `test-results/downloads/${fileName}`;
     await download.saveAs(savedPath);
-    const downloaded = readFileSync(
-      `test-results/downloads/${fileName}`,
-      "utf-8",
-    );
-    const original = readFileSync(`test-data/files/${fileName}`, "utf-8");
-    expect(downloaded).toBe(original);
+    expect(readFileSync(savedPath, "utf-8")).toBe(content);
   });
 });
