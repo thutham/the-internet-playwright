@@ -18,7 +18,4 @@ export class UploadPage extends BasePage {
     await this.page.locator("#file-upload").setInputFiles(filePath);
     await this.uploadBtn.click();
   }
-  // async uploadedFiles(): Promise<string> {
-  //   return (await this.uploadedFileName.innerText()).trim();
-  // }
 }

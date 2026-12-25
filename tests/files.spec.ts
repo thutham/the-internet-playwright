@@ -9,6 +9,7 @@ test.describe("upload file", () => {
     const fileStore = "test-data/files/sample.txt";
     await uploadPage.upload(fileStore);
     await expect(uploadPage.heading).toHaveText("File Uploaded!");
+    await expect(uploadPage.uploadedFileName).toHaveText("sample.txt");
   });
   test("should download the uploaded file", async ({
     uploadPage,
